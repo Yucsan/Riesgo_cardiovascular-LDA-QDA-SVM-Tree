@@ -1,5 +1,7 @@
 # 🫀 Riesgo cardiovascular: comparativa de cinco clasificadores
 
+[English version](README.en.md)
+
 Regresión logística, LDA, QDA, SVC y árbol de decisión para predecir la mortalidad por insuficiencia cardíaca en 299 pacientes. División estratificada 80/20, Stratified K-Fold de 5 particiones y `GridSearchCV` para SVC.
 
 ## ⚠️ Revisión posterior: fuga de información
