@@ -11,7 +11,7 @@ Regresión logística, LDA, QDA, SVC y árbol de decisión para predecir la mort
 |---|---|---|---|---|
 | Regresión logística | 91,7 % | 80,7 % | 83,3 % | 0,58 |
 | LDA | 88,3 % | 80,7 % | 81,7 % | 0,58 |
-| QDA | 86,7 % | 73,2 % | 73,3 % | 0,32 |
+| QDA | 86,7 % | 73,6 % | 73,3 % | 0,32 |
 | SVC | 91,7 % | 79,9 % | 81,7 % | 0,58 |
 | **Árbol de decisión** | 95,0 % | **83,7 %** | **83,3 %** | **0,74** |
 
@@ -27,6 +27,6 @@ La reevaluación se hizo en un script aparte; el notebook conserva el análisis 
 - El modelo debe elegirse con validación cruzada. El notebook original lo elige con el test.
 
 ## Ejecución
-Abre `Chang_Cam_FernandoYucsan_ECV.ipynb` junto a `historial_clinico.csv`. Para reproducir la reevaluación: `python reevaluacion_sin_fuga.py`. Requiere pandas, scikit-learn y Matplotlib.
+Abre `Chang_Cam_FernandoYucsan_ECV.ipynb` junto a `historial_clinico.csv`. Para reproducir la reevaluación: `python reevaluacion_sin_fuga.py`. Requiere pandas, scikit-learn y Matplotlib. Cifras obtenidas con scikit-learn 1.9.1; con 1.5.2, la CV de QDA es 73,2 %.
 
 Proyecto educativo, **no es una herramienta clínica**.

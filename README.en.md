@@ -27,8 +27,6 @@ The re-evaluation was done in a separate script; the notebook keeps the original
 - The model should be chosen with cross-validation. The original notebook chooses it with the test set.
 
 ## How to run it
-Open `Chang_Cam_FernandoYucsan_ECV.ipynb` next to `historial_clinico.csv`. To reproduce the re-evaluation: `python reevaluacion_sin_fuga.py`. Requires pandas, scikit-learn and Matplotlib.
-
-> With scikit-learn 1.9, the wildcard import `from sklearn.model_selection import *` fails. Replace it with `from sklearn.model_selection import train_test_split, cross_val_score, StratifiedKFold, GridSearchCV`. The figures above were reproduced this way.
+Open `Chang_Cam_FernandoYucsan_ECV.ipynb` next to `historial_clinico.csv`. To reproduce the re-evaluation: `python reevaluacion_sin_fuga.py`. Requires pandas, scikit-learn and Matplotlib. Figures obtained with scikit-learn 1.9.1; with 1.5.2, the QDA CV accuracy is 73.2%.
 
 Educational project, **not a clinical tool**.
